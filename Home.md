@@ -26,4 +26,4 @@ When filing a new bug, please remember to include:
 More info?
 ---------
 
-[Drop me a line](mailto:mail@brunoherfst.com)
+[Drop me a line](mailto:hello@brunoherfst.com) or check [the pages](_pages)
