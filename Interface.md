@@ -1,10 +1,12 @@
 ### Dialog for CoverBuilder and CoverBuilderPS
 
 #### 1. Presets (optional)
-Load presets into the dialog, also quick acces to last used settings.
+Load presets into the dialog, including acces to last used settings.
+
+See the [Preferences Page](Preferences) for more information.
 
 #### 2. Finish (optional)
-All-over finishes setting. This will add an instruction for the printer in the slug of the page.
+This will write a all-over finish instruction in the slug for the printer.
 
 #### 3. Measurement unit (optional)
 Sets the measurement unit that is used to create the cover.
