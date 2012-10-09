@@ -12,7 +12,7 @@ Sets the measurement unit that is used to create your template.
 It can also convert your input from one measurement into another.
 
 At the moment CoverBuilder only supports Millimetres and Inches.
-[See buying feutures]
+[See [buying features](Payment Model)]
 
 #### 3. Width (required)
 The _width_ of the front or back cover.
