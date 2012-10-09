@@ -3,3 +3,6 @@ Select an object and choose add to publisher items, give it a name and the objec
 
 ### Combine into one app
 One app that drives Photoshop and InDesign.
+
+### Better measurement input fields
+include postscript-points and auto-convert unit.
