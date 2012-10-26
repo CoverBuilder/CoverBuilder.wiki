@@ -1,0 +1,10 @@
+CoverBuilder is made for the Mac and should be compatible with the Mac versions of:
+
+* InDesign CS5 (Not tested, should work)  
+* InDesign CS5.5 (Pass)  
+* InDesign CS6 (Pass)
+* Photoshop CS5 (Not tested, should work)  
+* Photoshop CS5.5 (Pass)  
+* Photoshop CS6 (Pass)  
+
+Trying to run the software elsewhere is likely to produce unwanted results.
