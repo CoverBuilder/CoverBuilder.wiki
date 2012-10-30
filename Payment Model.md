@@ -1,5 +1,5 @@
-CoverBuilder is [_Pay what you want_](http://en.wikipedia.org/wiki/Pay_what_you_want) meaning you will get fully operational software without having a serial number.
-After donation I will send you a serial number which will get rid of the UNREGISTERED button in the dialog window [see the [Interface page](Interface) in the wiki]
+CoverBuilder is [_Pay what you want_](http://en.wikipedia.org/wiki/Pay_what_you_want) meaning you will get fully operational software without having a licence.
+After donation I will send you a licence file which get rid of the UNREGISTERED button in the dialog window [see the [Interface page](Interface) in the wiki]
 
 #### Recommended donation
 The recommended donation price is $20
