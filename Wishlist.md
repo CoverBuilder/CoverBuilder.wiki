@@ -1,5 +1,5 @@
 ### Add to publisher items
-Select an object and choose add to publisher items, give it a name and the object will be safed in the CoverBuilder Library. Item name together with it’s dimensions and page number will be saved. So we can place this item when building a cover.
+Select an object and choose 'add to publisher items', give it a name and the object will be saved in the CoverBuilder Library. The item can be placed later on your next cover.
 
 ### Combine into one app
 One app that drives Photoshop and InDesign.
