@@ -1,4 +1,4 @@
-CoverBuilder is made for the Mac and should be compatible with the Mac versions of:
+CoverBuilder is made for Mac and should be compatible with the Mac versions of:
 
 * InDesign CS5 (Not tested, should work)  
 * InDesign CS5.5 (Pass)  
