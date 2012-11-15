@@ -51,4 +51,4 @@ This will write an all-over finish instruction in the slug for the printer.
 This button saves or clears the settings in the [preference file](Preferences) so you can load them later via the Presets dropdown [See 1. _Presets_]
 
 #### 13. UNREGISTERED
-This is a reminder that you haven’t [paid](Payment Model) for CoverBuilder, or haven’t recieved/entered your serial number yet. The app will always work the same as when you are registered. The only difference is that this button will disappear. [Register your app here.](http://coverbuilder.brunoherfst.com)
+This is a reminder that you haven’t [paid](Payment Model) for CoverBuilder, or haven’t received/entered your serial number yet. The unregistered app will always work the same as when you are registered. The only difference is that the button will disappear. [Register your app here.](http://coverbuilder.brunoherfst.com)
