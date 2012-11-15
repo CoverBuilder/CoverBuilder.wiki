@@ -1,13 +1,12 @@
-CoverBuilder exist of two stand-alone scripts: One for Adobe InDesign and one for Adobe Photoshop. All settings from InDesign will be accessible from within photoshop and visa-versa – set values once.
+CoverBuilder exists of two stand-alone scripts: one for Adobe InDesign and one for Adobe Photoshop. All settings from InDesign will be accessible from within photoshop and visa-versa – set values once.
 
 #### 1. CoverBuilder
 
-CoverBuilder for InDesign is still in development but an alpha will be released soon! If you want to get notified when it’s ready for download, 
-or you want to become an beta tester, please [register your interest](http://coverbuilder.brunoherfst.com).
+CoverBuilder for InDesign is a start-up script for Adobe InDesign which you can download [here](http://coverbuilder.brunoherfst.com).
 
 #### 2. CoverBuilder PS
 
-CoverBuilder PS is a standalone script for Photoshop that interfaces effortlessly with the plugin for indesign. CoverBuilder PS creates cover files in Photoshop that exactly reflect your InDesign file.
+CoverBuilder PS is a stand-alone script for Photoshop that interfaces effortlessly with the plugin for InDesign. CoverBuilder PS creates cover files in Photoshop that mirror your InDesign template.
 
 [Download](http://coverbuilder.brunoherfst.com/) the latest version.
 
@@ -18,7 +17,7 @@ CoverBuilder bugs and feature requests are tracked with [the github issue tracke
 When filing a new bug, please remember to include:
 
 * CoverBuilder version
-* platform/OS version
+* OS version
 * reproduction steps
 * actual and expected results
 
