@@ -1,4 +1,4 @@
-CoverBuilder exists of two stand-alone scripts: one for Adobe InDesign and one for Adobe Photoshop. All settings from InDesign will be accessible from within Photoshop and visa-versa – set values once.
+CoverBuilder exists of two stand-alone scripts: one for Adobe InDesign and one for Adobe Photoshop. All settings from InDesign will be accessible from within Photoshop and visa-versa – you only need to set values once.
 
 #### 1. CoverBuilder
 
