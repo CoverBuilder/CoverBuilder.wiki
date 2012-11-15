@@ -1,4 +1,4 @@
-The shared preferences between CoverBuilder and CoverBuilderPS are saved in the your home library as [JSON notation](http://www.json.org/) (JavaScript Object Notation)
+The shared preferences between CoverBuilder and CoverBuilderPS are saved in your Home Library as [JSON notation](http://www.json.org/) (JavaScript Object Notation)
 
     ~/Library/Application Support/CoverBuilder/CoverBuilder_Prefs.json
 
