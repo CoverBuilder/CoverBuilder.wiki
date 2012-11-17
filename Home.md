@@ -10,17 +10,6 @@ CoverBuilder PS is a stand-alone script for Photoshop that interfaces effortless
 
 [Download](http://coverbuilder.brunoherfst.com/) the latest version.
 
-I found a bug/missing feature!
-------------------------------
-     
-CoverBuilder bugs and feature requests are tracked with [the github issue tracker](https://github.com/GitBruno/CoverBuilder/issues). 
-When filing a new bug, please remember to include:
-
-* CoverBuilder version
-* OS version
-* reproduction steps
-* actual and expected results
-
 
 More info?
 ---------
