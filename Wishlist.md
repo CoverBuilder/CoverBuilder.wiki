@@ -1,3 +1,9 @@
+### Add left and right flap
+Option to adjust both flaps separately
+
+### Flap Fold-over corrector
+A little helper to adjust the current template
+
 ### Add to publisher items
 Select an object and choose 'add to publisher items', give it a name and the object will be saved in the CoverBuilder Library. The item can be placed later on your next cover.
 
