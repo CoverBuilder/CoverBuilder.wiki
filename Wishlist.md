@@ -1,3 +1,6 @@
+### CoverBuilderPS export front cover
+A helper script to crop the file to front cover only
+
 ### Add left and right flap
 Option to adjust both flaps separately
 
