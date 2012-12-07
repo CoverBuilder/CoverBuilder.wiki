@@ -1,4 +1,4 @@
-[[https://raw.github.com/GitBruno/CoverBuilder/master/Pictures/CoverBuilder_icon_250x250.png]]
+[[https://raw.github.com/GitBruno/CoverBuilder/master/Icon/CoverBuilder_icon_100x100.png]]
 
 CoverBuilder exists of two stand-alone scripts: one for Adobe InDesign and one for Adobe Photoshop. All settings from InDesign will be accessible from within Photoshop and visa-versa – you only need to set values once.
 
