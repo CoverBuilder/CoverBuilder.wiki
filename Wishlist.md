@@ -15,3 +15,6 @@ One app that drives both Photoshop and InDesign.
 
 ### Better measurement input fields
 Include postscript-points and auto-convert unit.
+
+### Support for Windows
+Anyone?
