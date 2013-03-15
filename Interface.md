@@ -29,7 +29,7 @@ The width of the spine.
 Bleed size.  
 (Note: covers build with coverbuilder will include a 5mm slug)
 
-#### 7. Hinge Settings (optional)
+#### 7. Hinge/Gutter Settings (optional)
 Specify the hinge and confirmation if this size is included or excluded from the width [See 3. _Width_].
 
 #### 8. Flaps/Binding (optional)
