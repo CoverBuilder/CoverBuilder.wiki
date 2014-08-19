@@ -3,7 +3,7 @@
 CoverBuilder
 ============
 
-CoverBuilder is a start-up script for Adobe InDesign to create solid book cover templates. You can also send the details of your InDesign template to Photoshop which will build a PSD that mirrors your InDesign template.
+CoverBuilder is a start-up script for Adobe InDesign to create solid book cover templates.
 
 [Download the latest version](http://coverbuilder.brunoherfst.com/).
 
