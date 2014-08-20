@@ -6,7 +6,7 @@ You can also install the scripts manually:
 
 CoverBuilder is a start-up script for InDesign and must therefore reside inside the “startup scripts” folder as shown below:
 
-	Your Application Folder/Scripts/startup scripts/CoverBuilder_INDD_StartUp.jsx
+	Your Application Folder/Scripts/startup scripts/CoverBuilder
 
 After restart CoverBuilder will appear in the new file menu:
 
