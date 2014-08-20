@@ -26,26 +26,42 @@ Trim size height of cover (board height for hardbacks).
 The width of the spine.
 
 #### 6. Bleed (optional)
-Bleed size.  
+Bleed size.
 (Note: covers build with coverbuilder will include a 5mm slug)
 
 #### 7. Hinge/Gutter Settings (optional)
-Specify the hinge and confirmation if this size is included or excluded from the width [See 3. _Width_].
+Specify the hinge or gutter. You can either include or exclude this from the width [See 3. _Width_].
 
-#### 8. Flaps/Binding (optional)
+#### 8. Flaps or Binding (optional)
 Set the flap-width or (quarter) binding width here.
 You can include or exclude the (quarter) binding from the width [See 3. _Width_].
 If you chose flaps, a drop-down for a Fold Over will appear [See 9. _Fold Over_]. 
 
 #### 9. Fold Over (optional)
-Set the fold-over of the flap [see 8. _Flaps/Binding_] we can add(+) or subtract(-) this from the width of the flap.
+Set the fold-over of the flap [see 8. _Flaps/Binding_] we can add(+) or subtract(-) this from the width of the flap [See 8. _Flaps_]. Or subtract it from width [See 3. _Width_].
 
-#### 10. Publisher Items (optional)
-Choose which publisher items you want to place. For example; spine logo, barcode, branding.
-This is not included in the public download, but you could [buy](mailto:hello@brunoherfst.com?subject=Question) a custom version.
+#### 10. Wrap (optional)
+This is to define the fold-over or wrap of the boards of a hardback. For Covers build with CoverBuilder this becomes part of the bleed [See 6. _Bleed_]. You can either add(+) or subtract(-) this from the given bleed.
 
-#### 11. Finish (optional)
-This will write an all-over finish instruction in the slug for the printer.
+#### 11. Margins (optional)
+Here can you define what you would like to set page margins too for each part of the book. Standard this is set to 10mm as this gives you a sense of scale.
 
-#### 12. Save/Clear Preset
-This button saves or clears the settings in the [preference file](Preferences) so you can load them later via the Presets dropdown [See 1. _Presets_]
+#### 12. Preview Margins
+This gives you a quick preview as what the margins are set to. [See 11. _Margins_]
+
+#### 13. Optional Area
+Settings in this area are optional and do not have to be set to build a cover.
+
+#### 14. Build
+The big Go or OK button. Builds the cover as per settings above.
+
+#### 15. Cancel
+Exit CoverBuilder.
+
+#### 16. Safe Presets
+Safe the data in the CoverBuilder window as a preset, so you can load these at a later stage. [See 1. _Presets_]
+
+#### 17. Help
+Go to the CoverBuilder website. You can also [contact me](mailto:mail@brunoherfst.com) if you need help.
+
+
