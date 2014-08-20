@@ -1,4 +1,4 @@
-# CoverBuilder User Interface
+# CoverBuilder UI
 
 [[https://raw.github.com/GitBruno/CoverBuilder/master/Pictures/CoverBuilder_Dialog_Numbered.jpg]]
 
