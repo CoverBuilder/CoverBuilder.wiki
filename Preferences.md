@@ -1,8 +1,9 @@
-The shared preferences between CoverBuilder and CoverBuilderPS are saved in your Home Library as [JSON notation](http://www.json.org/) (JavaScript Object Notation)
+The CoverBuilder preferences and settings files are saved in your Home Library as [JSON notation](http://www.json.org/) (JavaScript Object Notation)
 
-    ~/Library/Application Support/CoverBuilder/CoverBuilder_Prefs.json
+    ~/Library/Application Support/CoverBuilder.preferences
+    ~/Library/Application Support/CoverBuilder.settings
 
-Example/standard presets:
+Example/standard preferences:
 
 	{"presets": [
         {name:"A", width:111, height:181, spine:0.0, ppi:300, bleed:5, hinge:0, inExCludeHinge:0, quarterBinding:0, inExCludeQB:0, flap:0, fold:0.0, inExCludeFold:0, margin:[0,0,0,0], measureUnit:0, publisher:"Unknown", finish:1},
