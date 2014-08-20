@@ -12,7 +12,7 @@ Sets the measurement unit that is used to create your template.
 It can also convert your input from one measurement into another.
 
 At the moment, CoverBuilder only supports Millimetres and Inches.
-[See [buying features](Payment Model)]
+[Contact me](mailto:mail@brunoherfst.com) if you are interested in adding a unit of measure.
 
 #### 3. Width (required)
 The _width_ of the front or back cover.
@@ -49,6 +49,3 @@ This will write an all-over finish instruction in the slug for the printer.
 
 #### 12. Save/Clear Preset
 This button saves or clears the settings in the [preference file](Preferences) so you can load them later via the Presets dropdown [See 1. _Presets_]
-
-#### 13. UNREGISTERED
-This is a reminder that you haven’t [paid](Payment Model) for CoverBuilder, or haven’t received/entered your serial number yet. The unregistered app will always work the same as when you are registered. The only difference is that the button will disappear. [Register your app here.](http://coverbuilder.brunoherfst.com)
