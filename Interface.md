@@ -62,6 +62,4 @@ Exit CoverBuilder.
 Safe the data in the CoverBuilder window as a preset, so you can load these at a later stage. [See 1. _Presets_]
 
 #### 17. Help
-Go to the CoverBuilder website. You can also [contact me](mailto:mail@brunoherfst.com) if you need help.
-
-
+Visit the [CoverBuilder website](http://coverbuilder.brunoherfst.com/). You can also [contact me](mailto:mail@brunoherfst.com) if you need help.
