@@ -8,7 +8,7 @@ CoverBuilder is made for Adobe Indesign and should be compatible with the follow
 * Photoshop CS5.5 (Pass)  
 * Photoshop CS6 (Pass)  
 
-### Windows XP
+### Windows 8
 * InDesign CC (Not tested, should work) 
 
 Trying to run the software elsewhere is likely to produce unwanted results.
