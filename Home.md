@@ -1,4 +1,4 @@
-[[http://raw.githubusercontent.com/GitBruno/CoverBuilder/master/Pictures/CB_display_1.jpeg]]
+![](http://raw.githubusercontent.com/GitBruno/CoverBuilder/master/Pictures/CB_display_1.jpeg)
 
 CoverBuilder
 ============
