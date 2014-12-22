@@ -1,4 +1,4 @@
-[[https://raw.github.com/GitBruno/CoverBuilder/master/Icon/CoverBuilder_icon_100x100.png]]
+[[http://raw.githubusercontent.com/GitBruno/CoverBuilder/master/Installer/Icon/CoverBuilder_icon_250x250.png]]
 
 CoverBuilder
 ============
