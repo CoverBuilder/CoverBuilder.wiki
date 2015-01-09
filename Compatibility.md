@@ -1,14 +1,9 @@
-CoverBuilder is made for Adobe Indesign and should be compatible with the following:
+CoverBuilder is build for and compatible with the following versions of Adobe InDesign and Photoshop:
 
-### Mac OSX
-* InDesign CS5 (Not tested, should work)  
-* InDesign CS5.5 (Pass)  
-* InDesign CS6 (Pass)
-* Photoshop CS5 (Not tested, should work)  
-* Photoshop CS5.5 (Pass)  
-* Photoshop CS6 (Pass)  
+* CS5 Released April 2010 
+* CS5.5 Released April 2011 
+* CS6 Released 23 April 2012 
+* CC Released 15 January 2014 
+* CC 2014 Released 18 June 2014 
 
-### Windows 8
-* InDesign CC (Not tested, should work) 
-
-Trying to run the software elsewhere is likely to produce unwanted results.
+Trying to run the software elsewhere is likely to produce unwanted results. CoverBuilder sets up the cover as separate pages (front, back, spine and flaps). Pages with different sizes are supported from InDesign CS5 and onwards. Therefore CoverBuilder will not run on any InDesign version pre CS5.
